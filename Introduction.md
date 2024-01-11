@@ -8,6 +8,8 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Verilog was the new Synthesis Language and C++ or System verilog is the Test-bench Language
 
+# Step 4
+Waveform window opens which looks as shown below:
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
