@@ -12,7 +12,7 @@
 * [Examples](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-scenerios)
    * [Addition](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-circuit)
    * [D Flip Flop](https://github.com/muneeb-mbytes/edge_spartan6/wiki/counter_debounce)
-   * [Array](https://github.com/muneeb-mbytes/edge_spartan6/wiki/alternative%20debouncing)
+   * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Dynamic array](https://github.com/muneeb-mbytes/verilator/wiki/ARRAYS:#dynamic-array)
       * [Associative array](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
       * [Queues](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
