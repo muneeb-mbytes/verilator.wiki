@@ -103,15 +103,16 @@ Upon running the executable file using the above command we get the display stat
 
  To open gtkwave follow the below commands
 
- Install gtkwave using sudo apt-get install gtkwave
+ Install gtkwave using **sudo apt-get install gtkwave**
 
-![Screenshot from 2024-01-11 13-02-04](https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009)
+![Screenshot from 2024-01-11 13-09-28](https://github.com/muneeb-mbytes/verilator/assets/109358747/dc7bc420-a6c2-46b7-a477-5df542bf00bf)
+
 
 # Step 4
 
 Waveform window opens which looks as shown below:
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
+![Screenshot from 2024-01-11 13-02-04](https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009)
 
 
 
