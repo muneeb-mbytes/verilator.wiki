@@ -88,6 +88,13 @@ To run the above testbench follow the two below commands
 
 Command 1:
 
+![Screenshot from 2024-01-11 12-50-17](https://github.com/muneeb-mbytes/verilator/assets/109358747/f259b85f-d92b-46da-b773-30d95f12ea7f)
+
+Command 2
+
+![Screenshot from 2024-01-11 12-50-45](https://github.com/muneeb-mbytes/verilator/assets/109358747/9ba6ae52-9539-4605-b197-4f687dc4aaa4)
+
+
 
 
 
