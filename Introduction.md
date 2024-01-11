@@ -44,14 +44,10 @@ Verilator is a free,high performance and open-source software tool which convert
 
 Note: 
 
+Verilator is Community Driven & Openly Licensed and guided by the CHIPS Alliance and Linux Foundation
+
+
 ![image](https://github.com/muneeb-mbytes/verilator/assets/109358747/7e514282-d1fe-415a-8f8f-7620c33ba77d)
-
- 	
-
-Community Driven & Openly Licensed
-
-Guided by the CHIPS Alliance and Linux Foundation
-
 
 
 ## How a Verilator works?
