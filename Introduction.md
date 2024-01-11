@@ -42,6 +42,16 @@ Verilator is a free,high performance and open-source software tool which convert
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/04e41d31-3389-43e4-a7d4-ce764d88732e)
 
+Note: 
+
+![image](https://github.com/muneeb-mbytes/verilator/assets/109358747/7e514282-d1fe-415a-8f8f-7620c33ba77d)
+
+ 	
+
+Community Driven & Openly Licensed
+
+Guided by the CHIPS Alliance and Linux Foundation
+
 
 
 ## How a Verilator works?
