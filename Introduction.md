@@ -3,6 +3,11 @@ WHAT
 Verilator is a free,high performance and open-source software tool which converts a Hardware description language to a cycle-accurate behavioral model in C++ or System C.
  It achieves that speed by generating highly optimized C++ code from a given hardware design.
 
+
+![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/6aee602e-80df-498f-bc92-cd4c051a33c0)
+
+
+
 WHY Verilator?
 
 Outperforms many commercial simulators.
