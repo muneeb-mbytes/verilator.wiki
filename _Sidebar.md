@@ -10,7 +10,7 @@
    * [Why Verilator]()
    
 * [Examples](https://github.com/muneeb-mbytes/verilator/wiki/Examples)
-   * [Addition](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-circuit)
+   * [Addition](https://github.com/muneeb-mbytes/verilator/wiki/ADDITION)
    * [D Flip Flop](https://github.com/muneeb-mbytes/verilator/wiki/System-Verilog-Examples)
    * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Dynamic array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#dynamic-array)
