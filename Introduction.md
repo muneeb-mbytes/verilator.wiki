@@ -35,11 +35,11 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Supports automatically partitioning designs into single and multi threaded output models improving the performance.
 
-* Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
-
 * Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
 
 * Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
+
+* Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/04e41d31-3389-43e4-a7d4-ce764d88732e)
 
