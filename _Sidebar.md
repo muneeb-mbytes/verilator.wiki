@@ -7,7 +7,7 @@
 * [Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [History of Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction#history-of-verilator)
-   * [Why Verilator](
+   * [Why Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction#why-verilator)
    
 * [Examples](https://github.com/muneeb-mbytes/verilator/wiki/Examples)
    * [Addition](https://github.com/muneeb-mbytes/verilator/wiki/ADDITION)
