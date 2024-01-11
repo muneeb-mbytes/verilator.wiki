@@ -105,7 +105,7 @@ Command 2
 
 Upon running the executable file using the above command we get the display statement containing message “hello”.
 
-# Step 3
+### Step 3
 
  To open gtkwave follow the below commands
 
@@ -114,7 +114,7 @@ Upon running the executable file using the above command we get the display stat
 ![Screenshot from 2024-01-11 13-09-28](https://github.com/muneeb-mbytes/verilator/assets/109358747/dc7bc420-a6c2-46b7-a477-5df542bf00bf)
 
 
-# Step 4
+### Step 4
 
 Waveform window opens which looks as shown below:
 
