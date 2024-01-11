@@ -19,7 +19,7 @@
       * [fork_join](https://github.com/muneeb-mbytes/verilator/wiki/Process_fork_join#fork-join)
       * [fork_join_any](https://github.com/muneeb-mbytes/verilator/wiki/Process_fork_join#fork-join_any)
       * [fork_join_none](https://github.com/muneeb-mbytes/verilator/wiki/Process_fork_join#fork-join_none)
-   * [OOPS]()
+   * [OOPS](https://github.com/muneeb-mbytes/verilator/wiki/oops)
       * [Inheritance]()
       * [Polymorphism]()
       * [Encapsulation]()
