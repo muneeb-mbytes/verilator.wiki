@@ -73,9 +73,9 @@ Verilator is a free,high performance and open-source software tool which convert
 
 ## Verilator example with detailed steps
 
-## Steps to be followed for running SV design code and Testbench in Verilator
+Let us consider a simple example and run it using Verilator. Steps are as follows:
 
-# Step 1
+### Step 1
  
 SV design code and testbench code is written in Verilator
 
@@ -86,7 +86,7 @@ Simple addition is taken as an example
 ![Screenshot from 2024-01-11 12-04-27](https://github.com/muneeb-mbytes/verilator/assets/109358747/9887cbd0-1491-49f7-b1d0-34d03ef585cd)
 
 
-# Step 2
+### Step 2
 
 To run the above testbench follow the two below commands
 
