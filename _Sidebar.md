@@ -7,7 +7,7 @@
 
 * [Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
-  
+   * [Why Verilator]()
    
 * [Examples](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-scenerios)
    * [Addition](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-circuit)
