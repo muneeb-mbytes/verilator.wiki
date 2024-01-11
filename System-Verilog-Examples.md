@@ -6,12 +6,54 @@
 
 **Step 3: Write a design file**
 ```sv
+module dff(clk,reset,d,out);
+input wire clk,reset,d;
+output reg out;
 
+always@(posedge clk)
+begin
+    if(!reset)
+        out<=0;
+    else
+        out<=d;
+end
+endmodule
 ```
 
 **Step 4: Write a testbench to test your design**
 ```sv
-TB
+`timescale 1ns/1ns
+`include "dff.sv"
+module dff_tb;
+reg clk,reset,d;
+wire out;
+
+dff d1(.clk(clk),.reset(reset),.d(d),.out(out));
+
+initial begin
+clk=1'b0;
+forever #5 clk=~clk;
+end
+
+initial begin
+$dumpfile("dump.vcd");
+$dumpvars();
+
+reset=1'b0;
+#5 reset=1'b0;
+#5 reset=1'b1;
+#10 d=1;
+#10 d=0;
+#5 d=1;
+#15 d=1;
+
+$display("This is D flipflop code");
+
+#500 $finish;
+end
+endmodule
+
+
 ```
 **Step 5: To run, Follow this below two commands**
 
