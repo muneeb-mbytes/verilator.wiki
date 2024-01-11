@@ -41,4 +41,8 @@
       * [Immediate](https://github.com/muneeb-mbytes/verilator/wiki/assertion#immediate-assertion)
       * [Concurrent](https://github.com/muneeb-mbytes/verilator/wiki/assertion#concurrent-assertion)
    * [Coverage](https://github.com/muneeb-mbytes/verilator/wiki/Coverage)
+   * [Interprocess communication](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication)
+      * [Events](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication#events)
+      * [Semaphore](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication#semaphore)
+      * [Mailbox](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication#mailbox)
      
