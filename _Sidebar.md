@@ -27,5 +27,5 @@
    * [Assertion](https://github.com/muneeb-mbytes/verilator/wiki/assertion)
       * [Immediate](https://github.com/muneeb-mbytes/verilator/wiki/assertion#immediate-assertion)
       * [Concurrent](https://github.com/muneeb-mbytes/verilator/wiki/assertion#concurrent-assertion)
-   * [Coverage]()
+   * [Coverage](https://github.com/muneeb-mbytes/verilator/wiki/Coverage)
      
