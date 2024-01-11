@@ -15,7 +15,7 @@
    * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Dynamic array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#dynamic-array)
       * [Associative array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#associative-array)
-      * [Queues](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
+      * [Queues](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#queue)
    * [Process](https://github.com/muneeb-mbytes/edge_spartan6/wiki/alternative%20debouncing)
       * [fork_join](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
       * [fork_join_any](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
