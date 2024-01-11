@@ -19,3 +19,8 @@ Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is acti
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/b2d70b92-9fc4-4167-b141-0211a6162c1b)
 
+
+Disadvantages:
+
+Verilator does not support the stratified scheduler, an algorithm that specifies the correct order of execution of SystemVerilog designs. This algorithm is dynamic by nature, and does not fit with Verilator’s static approach.
+
