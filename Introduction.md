@@ -6,7 +6,7 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * It can handle all versions of Verilog and also some SystemVerilog and achieves that speed by generating highly optimized C++ code from a given hardware design and is closer to synthesis than event-driven simulation.
 
-* Verilog was the new Synthesis Language  and C++ was the Test-bench Language
+* Verilog was the new Synthesis Language and C++ or System verilog is the Test-bench Language
 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
