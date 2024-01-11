@@ -1,59 +1,59 @@
-WHAT
+## VERILATOR
 
 Verilator is a free,high performance and open-source software tool which converts a Hardware description language to a cycle-accurate behavioral model in C++ or System C that after compiling can be executed.
 
-Verilator is not a traditional simulator but a compiler.
+* Verilator is not a traditional simulator but a compiler.
 
-It can handle all versions of Verilog and also some SystemVerilog and achieves that speed by generating highly optimized C++ code from a given hardware design and is closer to synthesis than event-driven simulation.
+* It can handle all versions of Verilog and also some SystemVerilog and achieves that speed by generating highly optimized C++ code from a given hardware design and is closer to synthesis than event-driven simulation.
 
-A C++ class is generated with a function which takes 2-state values on input ports and advance them to values on output ports at the next clock edge.
+* A C++ class is generated with a function which takes 2-state values on input ports and advance them to values on output ports at the next clock edge.
 
-SystemC is supported by providing a wrapper class using SystemC ports and with sensitivity to the clock(s), which will drive the ports of the underlying C++ model.
+* SystemC is supported by providing a wrapper class using SystemC ports and with sensitivity to the clock(s), which will drive the ports of the underlying C++ model.
 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
 
 
-WHY Verilator?
+## WHY Verilator?
 
-Outperforms many commercial simulators.
+* Outperforms many commercial simulators as Verilator promotes Faster RTL Development as verilog is a standard language and the waveforms look the same across RTL or SystemC, no new tools with faster verification development
 
-Supports automatically partitioning designs into single and multi threaded output models improving the performance.
+* Supports automatically partitioning designs into single and multi threaded output models improving the performance.
 
-Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
+* Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
 
-Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
+* Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
 
-Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
+* Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/16132b5c-bbf7-4e27-ad1d-a97a6375886d)
 
 
 
-How to use verilator?
+## How a Verilator works?
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/b2d70b92-9fc4-4167-b141-0211a6162c1b)
 
-The verilator executable is invoked with parameters similar to GCC (GNU Compiler collection is a compiler supporting various programming languages) or other simulators such as Cadence Verilog-XL/NC-Verilog, or Synopsys VCS.
+* The verilator executable is invoked with parameters similar to GCC (GNU Compiler collection is a compiler supporting various programming languages) or other simulators such as Cadence Verilog-XL/NC-Verilog, or Synopsys VCS.
 
-So the Verilator reads the specified SystemVerilog or RTL code, lints it,optionally adds coverage and waveform tracing support, and compiles the design into a source-level multi threaded C++ or SystemC model.
+* So the Verilator reads the specified SystemVerilog or RTL code, lints it,optionally adds coverage and waveform tracing support, and compiles the design into a source-level multi threaded C++ or SystemC model.
 
-Then the resulting model’s code is output as .cpp and .hfiles.
+* Then the resulting model’s code is output as .cpp and .hfiles.
 
-Note: This is referred to as “Verilating”, and the process is “to Verilate” where as the output is a “Verilated” model.
+**Note:** This is referred to as “Verilating”, and the process is “to Verilate” where as the output is a “Verilated” model.
 
-For simulation, a small-user written C++ wrapper file is required, the“wrapper”. This wrapper defines the C++ main function and instantiates the Verilated model as a C++/SystemC object.
+* For simulation, a small-user written C++ wrapper file is required, the“wrapper”. This wrapper defines the C++ main function and instantiates the Verilated model as a C++/SystemC object.
 
-The C++ wrapper thus creates a runtime library provided by Verilator and are compiled  to create a simulation executable performing the actual simulation during simulation runtime.
+* The C++ wrapper thus creates a runtime library provided by Verilator and are compiled  to create a simulation executable performing the actual simulation during simulation runtime.
 
-The executable may also generate waveform traces of the design that may be viewed. It may also create coverage analysis data for post-analysis.
+* The executable may also generate waveform traces of the design that may be viewed. It may also create coverage analysis data for post-analysis.
 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/753031b6-1b41-49ec-aac4-9e686d5322e0)
 
 
-Disadvantages:
+## Disadvantages:
 
 Verilator does not support the stratified scheduler, an algorithm that specifies the correct order of execution of SystemVerilog designs. This algorithm is dynamic by nature, and does not fit with Verilator’s static approach. Because of this, it doesn’t support UVM as well.
 
