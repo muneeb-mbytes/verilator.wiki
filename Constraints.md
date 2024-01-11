@@ -90,3 +90,7 @@ endmodule
 ![WhatsApp Image 2024-01-11 at 4 49 42 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/182689e2-eed3-454a-947b-4da7523e1db6)
 
 
+This is because it is not supported in Verilator 5.021 devel.
+We get a warning called CONSTRAINTIGN
+
+![image](https://github.com/muneeb-mbytes/verilator/assets/73732585/647b8748-9619-4764-b7c0-c308f5ca0bff)
