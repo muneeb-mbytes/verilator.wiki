@@ -1,12 +1,55 @@
 
 ## Addition example:
 
+**DESIGN**
+
 ``` SV
-'timescale 1ns/1ns   
+`timescale 1ns/1ns   
 module adder(a,b,sum);
 input wire [3:0]a,b;
 ouput reg [3:0]sum;
 
 assign sum=a+b;
-
 endmodule
+```
+
+**TESTBENCH**
+``` SV
+`timescale 1ns/1ns
+`include "adder.sv"
+module adder_tb;
+reg [3:0]a,b;
+wire [3:0]sum;
+
+adder add(.a(a),.b(b),.sum(sum));
+initial begin
+$dumpfile("dump.vcd");
+$dumpvars();
+
+a=5;
+b=10;
+
+#10
+
+a=2;
+b=4;
+
+#10
+
+a=4;
+b=3;
+
+
+#10
+
+a=6;
+b=9;
+$display("THIS IS A SIMPLE CODE FOR ADDING TWO NUMBERS");
+#15 $finish;
+end
+endmodule
+
+
+
+
+```
