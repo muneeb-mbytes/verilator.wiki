@@ -84,6 +84,7 @@ gtkwave dump.vcd
 ```
 
 
+![OUTPUT_WAVE](https://github.com/muneeb-mbytes/verilator/assets/103250421/7b19361b-98b9-430c-8eae-1b1883a9ba4f)
 
         
 
