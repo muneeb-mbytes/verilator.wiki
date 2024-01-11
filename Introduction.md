@@ -20,6 +20,9 @@ Community driven, Professionally supported and Openly Licensed that is its guide
 
 Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
 
+![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/16132b5c-bbf7-4e27-ad1d-a97a6375886d)
+
+
 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/b2d70b92-9fc4-4167-b141-0211a6162c1b)
