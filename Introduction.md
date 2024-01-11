@@ -6,12 +6,30 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * It can handle all versions of Verilog and also some SystemVerilog and achieves that speed by generating highly optimized C++ code from a given hardware design and is closer to synthesis than event-driven simulation.
 
+* Verilog was the new Synthesis Language  and C++ was the Test-bench Language
+
 * A C++ class is generated with a function which takes 2-state values on input ports and advance them to values on output ports at the next clock edge.
 
 * SystemC is supported by providing a wrapper class using SystemC ports and with sensitivity to the clock(s), which will drive the ports of the underlying C++ model.
 
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
+
+## History Of Verilator
+
+* Verilator was born in 1994 by by Paul Wasson
+
+* In 2001, Wilson Snyder took the kit, added a SystemC mode, and called it Verilator2. This was the first packaged public release.
+
+* In 2002, Wilson Snyder created Verilator 3.000 by rewriting Verilator from scratch in C++. This added many optimizations, yielding about a 2-5x performance gain.
+
+* In 2009, major SystemVerilog and DPI language support was added.
+
+* In 2018, Verilator 4.000 was released with multithreaded support.
+
+* In 2019, Verilator joined the CHIPS Alliance.
+
+* In 2022, Verilator 5.000 was released with IEEE scheduling semantics, fork/join, delay handling, DFG performance optimizations, and other improvements.
 
 
 
