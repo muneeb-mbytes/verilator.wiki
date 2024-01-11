@@ -30,6 +30,6 @@ endmodule
 
 ``` 
 
-### Output:
+### Error:
 
 ![WhatsApp Image 2024-01-11 at 3 09 51 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/d67478a7-4cca-4063-bc08-3023e900bf86)
