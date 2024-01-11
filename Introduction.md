@@ -31,11 +31,23 @@ Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is acti
 
 
 
+How to use verilator?
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/b2d70b92-9fc4-4167-b141-0211a6162c1b)
 
+The verilator executable is invoked with parameters similar to GCC (GNU Compiler collection is a compiler supporting various programming languages) or other simulators such as Cadence Verilog-XL/NC-Verilog, or Synopsys VCS.
 
-How to use verilator?
+So the Verilator reads the specified SystemVerilog or RTL code, lints it,optionally adds coverage and waveform tracing support, and compiles the design into a source-level multi threaded C++ or SystemC model.
+
+Then the resulting model’s code is output as .cpp and .hfiles.
+
+Note: This is referred to as “Verilating”, and the process is “to Verilate” where as the output is a “Verilated” model.
+
+For simulation, a small-user written C++ wrapper file is required, the“wrapper”. This wrapper defines the C++ main function and instantiates the Verilated model as a C++/SystemC object.
+
+The C++ wrapper thus creates a runtime library provided by Verilator and are compiled  to create a simulation executable performing the actual simulation during simulation runtime.
+
+The executable may also generate waveform traces of the design that may be viewed. It may also create coverage analysis data for post-analysis.
 
 
 
