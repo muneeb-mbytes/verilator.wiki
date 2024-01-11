@@ -14,7 +14,7 @@
    * [D Flip Flop](https://github.com/muneeb-mbytes/edge_spartan6/wiki/counter_debounce)
    * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Dynamic array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
-      * [Associative array](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
+      * [Associative array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Queues](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
    * [Process](https://github.com/muneeb-mbytes/edge_spartan6/wiki/alternative%20debouncing)
       * [fork_join](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Automate-Segment-Anode-Values-for-Seven-Segment-Display)
