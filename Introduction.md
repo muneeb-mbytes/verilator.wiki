@@ -50,6 +50,8 @@ The C++ wrapper thus creates a runtime library provided by Verilator and are com
 The executable may also generate waveform traces of the design that may be viewed. It may also create coverage analysis data for post-analysis.
 
 
+![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/599a6f41-8815-4895-937c-a26e2ede33b6)
+
 
 Disadvantages:
 
