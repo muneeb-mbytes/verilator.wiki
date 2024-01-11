@@ -8,10 +8,7 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Verilog was the new Synthesis Language and C++ or System verilog is the Test-bench Language
 
-# Step 4
-Waveform window opens which looks as shown below:
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
 ## History Of Verilator
 
@@ -109,6 +106,12 @@ Upon running the executable file using the above command we get the display stat
  Install gtkwave using sudo apt-get install gtkwave
 
 ![Screenshot from 2024-01-11 13-02-04](https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009)
+
+# Step 4
+
+Waveform window opens which looks as shown below:
+
+![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
 
 
