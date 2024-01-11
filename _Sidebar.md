@@ -1,7 +1,7 @@
 [Home](https://github.com/muneeb-mbytes/verilator/wiki)
 
 * [Installation](https://github.com/muneeb-mbytes/verilator/wiki/Installation-steps)
-  * [Windows](https://github.com/muneeb-mbytes/verilator/wiki/Installation-steps)
+  * [Windows](https://github.com/muneeb-mbytes/verilator/wiki/Verilator-Windows-Installation-Procedure)
   * [Fedora]()
 
 * [Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
