@@ -24,8 +24,8 @@
       * [Polymorphism](https://github.com/muneeb-mbytes/verilator/wiki/oops#polymorphism)
       * [Encapsulation](https://github.com/muneeb-mbytes/verilator/wiki/oops#encapsulation)
       * [Abstraction](https://github.com/muneeb-mbytes/verilator/wiki/oops#abstraction)
-   * [Assertion]()
-      * [Immediate]()
-      * [Concurrent]()
+   * [Assertion](https://github.com/muneeb-mbytes/verilator/wiki/assertion)
+      * [Immediate](https://github.com/muneeb-mbytes/verilator/wiki/assertion#immediate-assertion)
+      * [Concurrent](https://github.com/muneeb-mbytes/verilator/wiki/assertion#concurrent-assertion)
    * [Coverage]()
      
