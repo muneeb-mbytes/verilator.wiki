@@ -105,6 +105,8 @@ endmodule
 ### Output:
 ![WhatsApp Image 2024-01-11 at 12 45 14 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/c9a83236-1d0e-4bec-aecf-305819bf5c76)
 
+### Waveform:
+![WhatsApp Image 2024-01-11 at 2 20 07 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/693292d8-e726-46ad-b468-b7a7c51b6ffd)
 
 ## Concurrent Assertion:
 
