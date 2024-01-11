@@ -97,7 +97,8 @@ endmodule:prot
 ``` 
 ### Output:
 
-![WhatsApp Image 2024-01-11 at 3 03 25 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/b9682ec7-e972-4424-a70c-01170d69e8af)
+![WhatsApp Image 2024-01-11 at 3 07 04 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/93359c56-222b-48e9-a8bc-8900ac31df92)
+
 
 
 ### Protected:
@@ -143,18 +144,7 @@ endmodule:prot
 
 ### Output:
 
-![WhatsApp Image 2024-01-11 at 3 05 50 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/bc246ba8-6dd0-467e-a59e-d1b616c1d1b9)
+![WhatsApp Image 2024-01-11 at 3 07 27 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/49a201c8-1999-4bc8-9465-2d4d9cbfa8cc)
 
 
-But in the cadence simulator the output would be:
 
-``` SV
------------------------------------------------------------------
-                   0	Outside Fork-Join_none
------------------------------------------------------------------
-                   0	Process-1 Started
-                   0	Process-2 Startedt
-                   5	Process-1 Finished
-                  20	Process-2 Finished
-
-```
