@@ -3,7 +3,7 @@
 * [Installation](https://github.com/muneeb-mbytes/verilator/wiki/Installation-steps)
   * [Windows](https://github.com/muneeb-mbytes/verilator/wiki/Verilator-Windows-Installation-Procedure)
   * [Windows Subsystem For Linux](https://github.com/muneeb-mbytes/verilator/wiki/Installing-Verilator-via-WSL)
-  * [Fedora]()
+  * [Fedora](https://github.com/muneeb-mbytes/verilator/wiki/fedora-steps)
 
 * [Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
