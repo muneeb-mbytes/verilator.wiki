@@ -53,6 +53,60 @@ Verilator is a free,high performance and open-source software tool which convert
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/753031b6-1b41-49ec-aac4-9e686d5322e0)
 
 
+## Verilator example with detailed steps
+
+## Steps to be followed for running SV design code and Testbench in Verilator
+
+# Step 1
+ 
+SV design code and testbench code is written in Verilator
+
+Simple addition is taken as an example
+
+![Screenshot from 2024-01-11 12-03-48](https://github.com/muneeb-mbytes/verilator/assets/109358747/42c3fd64-259b-4334-a21d-200f8c923272)
+
+![Screenshot from 2024-01-11 12-04-27](https://github.com/muneeb-mbytes/verilator/assets/109358747/9887cbd0-1491-49f7-b1d0-34d03ef585cd)
+
+
+# Step 2
+
+To run the above testbench follow the two below commands
+
+Command 1:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Disadvantages:
 
 Verilator does not support the stratified scheduler, an algorithm that specifies the correct order of execution of SystemVerilog designs. This algorithm is dynamic by nature, and does not fit with Verilator’s static approach. Because of this, it doesn’t support UVM as well.
