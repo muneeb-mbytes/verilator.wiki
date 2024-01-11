@@ -55,3 +55,8 @@ endmodule
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/126642704/ad2df773-9b09-4558-ba66-75608024c2aa)
 
+### WAVEFORM
+
+![image](https://github.com/muneeb-mbytes/verilator/assets/126642704/ff0f5d1a-e767-4b8c-b629-137a81806f99)
+
+
