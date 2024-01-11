@@ -6,7 +6,7 @@
  
 
 * [Verilator](https://github.com/muneeb-mbytes/edge_spartan6/wiki/push-button)
-   * [Introduction](https://github.com/muneeb-mbytes/edge_spartan6/wiki/PUSHBUTTON)
+   * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
   
    
 * [Examples](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-scenerios)
