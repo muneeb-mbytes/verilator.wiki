@@ -68,13 +68,14 @@ verilator --binary --trace dff_tb.sv
 
 --trace : To get the waveform
 
-**Command 2**
-
-./obj_dir/V[testbench_file_name]
+**Command 2:** ./obj_dir/V[testbench_file_name]
 
 ```
 ./obj_dir/Vdff_tb
 ```
+For the above code you will see this output:
+
+![STEP4](https://github.com/muneeb-mbytes/verilator/assets/103250421/38655213-5776-4b08-b094-0acfdc70e1ac)
 
 **Step 6: Now to see the waveform, Follow the below command**
 
