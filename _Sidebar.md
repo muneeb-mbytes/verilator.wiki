@@ -10,7 +10,7 @@
    * [Why Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction#why-verilator)
    * [How a Verilator works](https://github.com/muneeb-mbytes/verilator/wiki/Introduction#how-a-verilator-works)
    * [Verilator example with detailed steps](https://github.com/muneeb-mbytes/verilator/wiki/Introduction#verilator-example-with-detailed-steps)
-   * [
+   
    
 * [Examples](https://github.com/muneeb-mbytes/verilator/wiki/Examples)
    * [Addition](https://github.com/muneeb-mbytes/verilator/wiki/ADDITION)
