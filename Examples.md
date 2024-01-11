@@ -10,4 +10,4 @@
 7|[OOPS](https://github.com/muneeb-mbytes/verilator/wiki/oops)| 
 8|[Assertion](https://github.com/muneeb-mbytes/verilator/wiki/assertion)| 
 9|[Coverage](https://github.com/muneeb-mbytes/verilator/wiki/Coverage)| 
-10|[Interprocess communication](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication| 
+10|[Interprocess communication](https://github.com/muneeb-mbytes/verilator/wiki/Interprocess-Communication)| 
