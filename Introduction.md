@@ -6,6 +6,11 @@ Verilator is a free,high performance and open-source software tool which convert
 WHY Verilator?
 
 Outperforms many commercial simulators.
+
 Single and multi threaded output models.
-Widely used by industries and academic deployment like Arm and RISC-V vendor IP.
-Community driven, Professionally supported and Openly Licensed that is its gided by the CHIPS Alliance and Linux Foundations.
+
+Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
+
+Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
+
+Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
