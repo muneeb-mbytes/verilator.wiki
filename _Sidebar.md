@@ -1,4 +1,4 @@
-[Home](https://github.com/muneeb-mbytes/edge_spartan6/wiki)
+[Home](https://github.com/muneeb-mbytes/verilator/wiki)
 
 * [Installation](https://github.com/muneeb-mbytes/edge_spartan6/wiki/UCF)
   * [Fedora](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Introduction)
