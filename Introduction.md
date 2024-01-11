@@ -8,10 +8,6 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Verilog was the new Synthesis Language  and C++ was the Test-bench Language
 
-* A C++ class is generated with a function which takes 2-state values on input ports and advance them to values on output ports at the next clock edge.
-
-* SystemC is supported by providing a wrapper class using SystemC ports and with sensitivity to the clock(s), which will drive the ports of the underlying C++ model.
-
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
