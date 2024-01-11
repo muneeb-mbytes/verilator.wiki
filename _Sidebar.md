@@ -9,7 +9,7 @@
    * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [Why Verilator]()
    
-* [Examples](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-scenerios)
+* [Examples](https://github.com/muneeb-mbytes/verilator/wiki/Examples)
    * [Addition](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Debouncing-circuit)
    * [D Flip Flop](https://github.com/muneeb-mbytes/verilator/wiki/System-Verilog-Examples)
    * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
