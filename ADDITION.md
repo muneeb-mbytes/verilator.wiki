@@ -8,4 +8,5 @@ input wire [3:0]a,b;
 ouput reg [3:0]sum;
 
 assign sum=a+b;
+
 endmodule
