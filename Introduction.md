@@ -106,6 +106,9 @@ Upon running the executable file using the above command we get the display stat
 
  Install gtkwave using sudo apt-get install gtkwave
 
+![Screenshot from 2024-01-11 13-02-04](https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009)
+
+
 
 
 
