@@ -29,7 +29,7 @@ Steps to be followed
 
 8. type unset VERILATOR_ROOT
    type cd verilator
-   type autoconf
+   type autoconf****
    type ./configure
 
 ![WhatsApp Image 2024-01-11 at 2 17 33 PM](https://github.com/muneeb-mbytes/verilator/assets/126808524/6b417c61-16a7-46f3-8d2d-4d4783b910d0)
@@ -38,5 +38,14 @@ Steps to be followed
 
 ![WhatsApp Image 2024-01-11 at 2 20 32 PM](https://github.com/muneeb-mbytes/verilator/assets/126808524/100a7a81-9a8b-4add-a7a8-b8319f56cb7e)
 
+10. type make test
+
+![WhatsApp Image 2024-01-11 at 2 43 06 PM](https://github.com/muneeb-mbytes/verilator/assets/126808524/7d6bbf2a-aa50-4389-8a69-dd7623a9ec16)
+
+11. type sudo make install
+
+![WhatsApp Image 2024-01-11 at 2 46 06 PM](https://github.com/muneeb-mbytes/verilator/assets/126808524/4b9a3908-44aa-4cf5-ab09-e655d5a4bd76)
+
+                                               **NOW YOU ARE READY TO GO**
 
    
