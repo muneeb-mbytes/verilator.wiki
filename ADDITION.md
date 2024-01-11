@@ -51,7 +51,7 @@ endmodule
 
 ```
 
-### Output:
+### OUTPUT:
 
 ![image](https://github.com/muneeb-mbytes/verilator/assets/126642704/ad2df773-9b09-4558-ba66-75608024c2aa)
 
