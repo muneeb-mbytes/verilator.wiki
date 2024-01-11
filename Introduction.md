@@ -4,7 +4,7 @@ Verilator is a free,high performance and open-source software tool which convert
  It achieves that speed by generating highly optimized C++ code from a given hardware design.
 
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/6aee602e-80df-498f-bc92-cd4c051a33c0)
+![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/027df68d-f698-4861-972f-61a3bce247f4)
 
 
 
