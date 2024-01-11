@@ -159,3 +159,6 @@ endmodule
 
 ![WhatsApp Image 2024-01-11 at 2 26 29 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/9ceb5295-563c-4399-b628-aa1800346e9f)
 
+Note: Verilator does not support sequences and variable delay assertions. It only supports simple expressions in assertions.
+
+
