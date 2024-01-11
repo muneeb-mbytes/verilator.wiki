@@ -14,8 +14,8 @@
    
    
 * [Examples](https://github.com/muneeb-mbytes/verilator/wiki/Examples)
-   * [Addition](https://github.com/muneeb-mbytes/verilator/wiki/ADDITION)
    * [D Flip Flop](https://github.com/muneeb-mbytes/verilator/wiki/System-Verilog-Examples)
+   * [Addition](https://github.com/muneeb-mbytes/verilator/wiki/ADDITION)
    * [Array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays)
       * [Dynamic array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#dynamic-array)
       * [Associative array](https://github.com/muneeb-mbytes/verilator/wiki/Arrays#associative-array)
