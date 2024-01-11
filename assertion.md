@@ -103,6 +103,11 @@ endmodule
 ``` 
 
 ### Output:
+
+To run assertions we need to add an extra option/Flag in the command called –assert. The modified command is shown below
+```
+verilator --binary --assert [testbench_file_name]  
+```
 ![WhatsApp Image 2024-01-11 at 12 45 14 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/c9a83236-1d0e-4bec-aecf-305819bf5c76)
 
 ### Waveform:
