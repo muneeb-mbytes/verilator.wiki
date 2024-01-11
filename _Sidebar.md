@@ -5,7 +5,7 @@
   * [Windows](https://github.com/muneeb-mbytes/edge_spartan6/wiki/Seven-Segment-Display-and-LCD)
  
 
-* [Verilator](https://github.com/muneeb-mbytes/edge_spartan6/wiki/push-button)
+* [Verilator](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
    * [Introduction](https://github.com/muneeb-mbytes/verilator/wiki/Introduction)
   
    
