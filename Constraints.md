@@ -27,6 +27,9 @@ endmodule
 
 ### Output:
 
+![image](https://github.com/muneeb-mbytes/verilator/assets/73732585/18c34721-c556-48d1-bece-a1f933477de4)
+
+
 ## Inline constraint
 
 ``` SV
@@ -41,7 +44,7 @@ module only_inline();
    generator gen = new();
   initial
   begin
-	for(int i=1;i<=2;i++)
+	for(int i=1;i<=10;i++)
 	begin
   	void'(gen.randomize() with {gen.value == 3 ;});
 	/* verilator lint_off STMTDLY */
