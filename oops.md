@@ -50,6 +50,49 @@ endmodule:inh_sam
 ![WhatsApp Image 2024-01-11 at 12 04 38 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/7915d706-243f-42ad-afdb-369a95e63fc9)
 
 
+## Polymorphism:
+
+``` SV
+                                          
+class parent;
+   virtual function void display();
+     $display("This is parent class");
+   endfunction:display
+ endclass:parent
+
+ class child1 extends parent;
+   function void display();
+   $display("This is child class1");
+   endfunction:display
+ endclass:child1
+
+ class child2 extends parent; //child1  -same output
+   function void display();
+     $display("This is child class2");
+     endfunction:display
+ endclass:child2
+
+ module poly_ex();
+   parent p1[1:0];
+   child1 c;
+   child2 c2;
+
+   initial begin
+     c = new();
+     c2 = new();
+     p1[0] = c;
+     p1[1]=c2;
+     p1[0].display();
+     p1[1].display();
+end
+ endmodule:poly_ex
+
+
+``` 
+### Output:
+
+![WhatsApp Image 2024-01-11 at 12 07 49 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/2b90b147-d7db-4d5e-90c4-2b35c36c60d6)
+
 
 ## Encapsulation:
 
@@ -146,5 +189,48 @@ endmodule:prot
 
 ![WhatsApp Image 2024-01-11 at 3 07 27 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/49a201c8-1999-4bc8-9465-2d4d9cbfa8cc)
 
+## Abstraction:
+
+``` SV
+                                          
+virtual class A;
+    int a,b,c;
+    pure virtual function void disp();
+    pure virtual task sum();
+ 
+  endclass:A
+ 
+  class B extends A;
+ 
+     function void disp();    // not really necessary to add vitual here
+      a =10;
+      $display("1.Value of a = %0d, b = %0d, c = %0d",a,b,c);
+    endfunction:disp
+ 
+     task sum();
+     c = a+b;
+     $display("2.Value of a = %0d, b = %0d, c = %0d",a,b,c);
+    endtask:sum
+ 
+  endclass:B
+ 
+  module pure_vir_fun_ex();
+ 
+    B b1;
+    initial begin
+      b1 = new;
+      b1.disp();
+      b1.b = 35;
+      b1.sum;
+ 
+    end
+ 
+  endmodule:pure_vir_fun_ex
+
+
+``` 
+### Output:
+
+![WhatsApp Image 2024-01-11 at 3 06 36 PM](https://github.com/muneeb-mbytes/verilator/assets/73732585/62b0b341-1c98-44f7-adca-614f77fb521c)
 
 
