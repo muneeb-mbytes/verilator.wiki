@@ -33,7 +33,7 @@ Verilator is a free,high performance and open-source software tool which convert
 
 ## Why Verilator?
 
-* Outperforms many commercial simulators as Verilator promotes Faster RTL Development as verilog is a standard language and the waveforms look the same across RTL or SystemC, no new tools with faster verification development
+* Outperforms many commercial simulators as Verilator promotes Faster RTL Development and verilog is a standard language where the waveform looks the same across RTL or SystemC.
 
 * Supports automatically partitioning designs into single and multi threaded output models improving the performance.
 
