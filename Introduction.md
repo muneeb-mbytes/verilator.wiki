@@ -29,7 +29,7 @@ Verilator is a free,high performance and open-source software tool which convert
 
 
 
-## Why Verilator and Where is it used?
+## Why Verilator?
 
 * Outperforms many commercial simulators as Verilator promotes Faster RTL Development and verilog is a standard language where the waveform looks the same across RTL or SystemC.
 
@@ -83,9 +83,10 @@ Let us consider a simple example and run it using Verilator. Steps are as follow
  
 SV design code and testbench code is written in Verilator
 
-Simple addition is taken as an example
+Simple addition is taken as an example\
 
-<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/42c3fd64-259b-4334-a21d-200f8c923272">
+![Screenshot from 2024-01-12 10-02-30](https://github.com/muneeb-mbytes/verilator/assets/109358747/e33270a8-b54f-4975-b348-8237cda9e596)
+
 
 ![Screenshot from 2024-01-12 09-59-59](https://github.com/muneeb-mbytes/verilator/assets/109358747/03f62d91-189c-4c05-81d5-dcb6d7adb7a5)
 
