@@ -87,7 +87,7 @@ Simple addition is taken as an example
 
 <p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/42c3fd64-259b-4334-a21d-200f8c923272">
 
-<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/9887cbd0-1491-49f7-b1d0-34d03ef585cd">
+![Screenshot from 2024-01-12 09-59-59](https://github.com/muneeb-mbytes/verilator/assets/109358747/03f62d91-189c-4c05-81d5-dcb6d7adb7a5)
 
 
 ### Step 2
