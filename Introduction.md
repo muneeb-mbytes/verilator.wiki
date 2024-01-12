@@ -11,8 +11,6 @@ Verilator is a free,high performance and open-source software tool which convert
 <p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/108125369/18f637c0-97a7-44b6-bf9f-764a8104005c">
 
 
-
-
 ## History Of Verilator
 
 * Verilator was born in 1994 by by Paul Wasson
@@ -37,17 +35,18 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Supports automatically partitioning designs into single and multi threaded output models improving the performance.
 
+* Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
+
+* Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
+
+* Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
+
 **Note:**
 
 Single threaded processes contain the execution of instructions in a single sequence. In other words, one command is processes at a time.
 
 Multi threaded processes allow the execution of multiple parts of a program at the same time.
 
-* Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
-
-* Also one of the key tools in the ASIC and FPGA ecosystem, which Antmicro is actively using and developing.
-
-* Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
 
 <p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/108125369/04e41d31-3389-43e4-a7d4-ce764d88732e">
 
