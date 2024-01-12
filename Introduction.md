@@ -8,6 +8,9 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Verilog was the new Synthesis Language and C++ or System verilog is the Test-bench Language
 
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/108125369/18f637c0-97a7-44b6-bf9f-764a8104005c">
+
+
 
 
 ## History Of Verilator
@@ -40,9 +43,9 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * Widely used by industries and academic deployment like Arm and RISC-V vendor IP 
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/04e41d31-3389-43e4-a7d4-ce764d88732e)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/108125369/04e41d31-3389-43e4-a7d4-ce764d88732e">
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/109358747/7e514282-d1fe-415a-8f8f-7620c33ba77d)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/7e514282-d1fe-415a-8f8f-7620c33ba77d">
 
 
 ## How a Verilator works?
@@ -64,7 +67,7 @@ Verilator is a free,high performance and open-source software tool which convert
 * The executable may also generate waveform traces of the design that may be viewed. It may also create coverage analysis data for post-analysis.
 
 
-![image](https://github.com/muneeb-mbytes/verilator/assets/108125369/753031b6-1b41-49ec-aac4-9e686d5322e0)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/108125369/753031b6-1b41-49ec-aac4-9e686d5322e0">
 
 
 ## Verilator example with detailed steps
@@ -77,9 +80,9 @@ SV design code and testbench code is written in Verilator
 
 Simple addition is taken as an example
 
-![Screenshot from 2024-01-11 12-03-48](https://github.com/muneeb-mbytes/verilator/assets/109358747/42c3fd64-259b-4334-a21d-200f8c923272)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/42c3fd64-259b-4334-a21d-200f8c923272">
 
-![Screenshot from 2024-01-11 12-04-27](https://github.com/muneeb-mbytes/verilator/assets/109358747/9887cbd0-1491-49f7-b1d0-34d03ef585cd)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/9887cbd0-1491-49f7-b1d0-34d03ef585cd">
 
 
 ### Step 2
@@ -88,7 +91,7 @@ To run the above testbench follow the two below commands
 
 Command 1:
 
-![Screenshot from 2024-01-11 12-50-17](https://github.com/muneeb-mbytes/verilator/assets/109358747/f259b85f-d92b-46da-b773-30d95f12ea7f)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/f259b85f-d92b-46da-b773-30d95f12ea7f">
 
 --binary: telling Verilator to do everything needed to create a simulation executable.
 It creates a new directory called obj_dir which contains executable file.
@@ -96,7 +99,7 @@ It creates a new directory called obj_dir which contains executable file.
 
 Command 2
 
-![Screenshot from 2024-01-11 12-50-45](https://github.com/muneeb-mbytes/verilator/assets/109358747/9ba6ae52-9539-4605-b197-4f687dc4aaa4)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/9ba6ae52-9539-4605-b197-4f687dc4aaa4">
 
 Upon running the executable file using the above command we get the display statement containing message “hello”.
 
@@ -106,14 +109,14 @@ Upon running the executable file using the above command we get the display stat
 
  Install gtkwave using **sudo apt-get install gtkwave**
 
-![Screenshot from 2024-01-11 13-09-28](https://github.com/muneeb-mbytes/verilator/assets/109358747/dc7bc420-a6c2-46b7-a477-5df542bf00bf)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/dc7bc420-a6c2-46b7-a477-5df542bf00bf">
 
 
 ### Step 4
 
 Waveform window opens which looks as shown below:
 
-![Screenshot from 2024-01-11 13-02-04](https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009)
+<p align="center"><img src="https://github.com/muneeb-mbytes/verilator/assets/109358747/85b7ad14-ec2f-4d4d-b992-b050ee513009">
 
 
 
