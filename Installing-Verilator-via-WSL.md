@@ -15,3 +15,29 @@ wsl --install
 * The working directory for Linux can be accessed from here:<br><img src = "https://github.com/muneeb-mbytes/verilator/assets/67193041/6995d02a-6946-4b0c-92c6-050f41c8855f" width = "20%" height = "20%">
 <br>Linux > Ubuntu > Home > "your_username"<br>
 💡Note: Right click on "your_username" folder and save it to quick access to make it easier to transfer files to your Linux Working Directory
+
+### Before Installing Verilator
+⚠️**It is a best practice to update and upgrade your OS for common tools and utilities before proceeding. The commands for update and upgrade are:**
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+## Verilator Installation
+### Installing Prerequisites
+```bash
+sudo apt-get install git help2man perl python3 make autoconf g++ flex bison ccache \
+libgoogle-perftools-dev numactl perl-doc \
+libfl2 \
+libfl-dev \
+zlib1g zlib1g-dev
+```
+### Installing Verilator via Git Quick Install
+```bash
+git clone https://github.com/verilator/verilator
+cd verilator
+autoconf
+./configure
+make
+sudo make install
+```
