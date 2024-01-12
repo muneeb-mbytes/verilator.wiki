@@ -54,7 +54,7 @@ Verilator is a free,high performance and open-source software tool which convert
 
 * The verilator executable is invoked with parameters similar to GCC (GNU Compiler collection is a compiler supporting various programming languages) or other simulators such as Cadence Verilog-XL/NC-Verilog, or Synopsys VCS.
 
-* So the Verilator reads the specified SystemVerilog or RTL code, lints it,optionally adds coverage and waveform tracing support, and compiles the design into a source-level multi threaded C++ or SystemC model.
+* So the Verilator reads the specified SystemVerilog or RTL code, lints it (statically analysing the designs for issues or errors),optionally adds coverage and waveform tracing support, and compiles the design into a source-level multi threaded C++ or SystemC model.
 
 * Then the resulting model’s code is output as .cpp and .hfiles.
 
