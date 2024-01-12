@@ -2,7 +2,7 @@
 
 Verilator is a free,high performance and open-source software tool which converts a Hardware description language to a cycle-accurate behavioral model in C++ or System C that after compiling can be executed.
 
-* Verilator is not a traditional simulator but a compiler.
+* Verilator is not a traditional simulator but is like a compiler which compiles the code.
 
 * It can handle all versions of Verilog and also some SystemVerilog and achieves that speed by generating highly optimized C++ code from a given hardware design and is closer to synthesis than event-driven simulation.
 
@@ -36,6 +36,12 @@ Verilator is a free,high performance and open-source software tool which convert
 * Outperforms many commercial simulators as Verilator promotes Faster RTL Development and verilog is a standard language where the waveform looks the same across RTL or SystemC.
 
 * Supports automatically partitioning designs into single and multi threaded output models improving the performance.
+
+**Note:**
+
+Single threaded processes contain the execution of instructions in a single sequence. In other words, one command is processes at a time.
+
+Multi threaded processes allow the execution of multiple parts of a program at the same time.
 
 * Community driven, Professionally supported and Openly Licensed that is its guided by the CHIPS Alliance and Linux Foundations.
 
