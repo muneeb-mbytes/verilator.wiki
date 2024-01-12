@@ -19,7 +19,7 @@
 7. select virtual hard disk memeory and click on next
 <img width="400" alt="Screenshot 2024-01-11 115929" src="https://github.com/muneeb-mbytes/verilator/assets/126808524/dd331d3a-b4ae-4bd5-98ed-9e9da05803b6">
 
-8. review summery and tap on finish 
+8. review summary and tap on finish 
  
 <img width="400" alt="Screenshot 2024-01-11 120146" src="https://github.com/muneeb-mbytes/verilator/assets/126808524/ed8aa3ab-9253-49f7-ab72-93e55cd86820">
 
