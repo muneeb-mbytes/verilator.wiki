@@ -41,3 +41,7 @@ autoconf
 make
 sudo make install
 ```
+### Installing gtkwave
+```bash
+sudo apt-get install gtkwave
+```
