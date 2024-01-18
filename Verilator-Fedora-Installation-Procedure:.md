@@ -1,9 +1,12 @@
 # Steps to install Verilator
-(open terminal in fedora by right click )
+(``Ctrl+Alt+T`` to open a Terminal)
 
-* sudo dnf install verilator
-*sudo dnf install git help2man perl python3 make autoconf g++ flex bison ccache   
-* sudo dnf install libgoogle-perftools-dev numactl perl-doc
+* ```bash
+sudo dnf install git help2man perl python3 make autoconf g++ flex bison ccache numactl perl-doc
+```
+_(In the below image, the packages were already installed. When prompted for password, enter password and when prompted to yes or no, ``y/n``, type ``y``)_
+![image](https://github.com/muneeb-mbytes/verilator/assets/126483491/eaa76f8c-890d-4d88-8a47-26fe287a0f66)
+
 * git clone https://github.com/verilator/verilator
 * unset VERILATOR_ROOT    # For bash
 * unsetenv VERILATOR_ROOT  # For csh
