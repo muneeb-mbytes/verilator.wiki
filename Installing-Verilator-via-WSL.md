@@ -1,5 +1,7 @@
 ## WSL(Ubuntu) Installation
-* Install Windows Subsystem for Linux by running your PowerShell in Administrator mode. By default, Ubuntu is the default Linux distribution that will get installed.
+* Install Windows Subsystem for Linux by running your PowerShell in Administrator mode. 
+<img src = "https://github.com/muneeb-mbytes/verilator/assets/67193041/d3d07287-cfdc-4c66-824f-b4e47ea504ae" width = "50%" height = "50%"> <br>
+By default, Ubuntu is the default Linux distribution that will get installed.
 ```cmd
 wsl --install
 ```
@@ -26,7 +28,7 @@ sudo apt-get upgrade
 ## Verilator Installation
 ### Installing Prerequisites
 ```bash
-sudo apt-get install git help2man perl python3 make autoconf g++ flex bison ccache \
+sudo apt-get install git gcc perl python3 make autoconf g++ flex bison ccache \
 libgoogle-perftools-dev numactl perl-doc \
 libfl2 \
 libfl-dev \
